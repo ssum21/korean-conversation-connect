@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 환경 변수
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 데이터 파일 (크기가 큰 파일들)
+*.json
+!requirements.txt
+
+# 모델 및 출력 파일
+models/
+outputs/
+*.png
+*.jpg
+*.jpeg
+
+# 임시 파일
+*_temp.json
+train_temp.json
+val_temp.json
+
+# 로그
+*.log
+
+# CSV 결과 파일
+*.csv
